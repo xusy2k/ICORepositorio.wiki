@@ -8,4 +8,4 @@ Pasito a pasito
 
 ## Apartados
 
-* [Indice de WhitePapers](WhitePapers/Home.md)
+* [Indice de WhitePapers](WhitePapers/WhitePapers.md)
