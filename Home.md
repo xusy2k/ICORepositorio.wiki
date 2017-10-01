@@ -19,6 +19,12 @@
 * [Bitcoin and Cryptocurrency Technologies](https://es.coursera.org/learn/cryptocurrency)
 * [Masterethereum](http://www.masterethereum.com/)
 
+## Programación
+
+* [Learn Blockchains by Building One](https://hackernoon.com/learn-blockchains-by-building-one-117428612f46)
+* [Python implementation of a blockchain in less than 200 lines of code](https://github.com/EricAlcaide/pysimplechain/)
+* [A blockchain in 200 lines of code](https://medium.com/@lhartikk/a-blockchain-in-200-lines-of-code-963cc1cc0e54)
+
 ## Meetups [Grupo Telegram](https://t.me/SpainBitcoinBlockchainMeetups)
 
 * [León Blockchain HUB!](https://www.meetup.com/es-ES/preview/blockchainleon/)
