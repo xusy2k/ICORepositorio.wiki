@@ -8,6 +8,13 @@
 
 * [Blockchain: la revolución industrial de Internet](http://libroblockchain.com/)
 
+## Documentos
+
+* [[Zipper-investment-platform,-Blockchain-based-investing-and-contributing-to-early-stage-token-projects]]
+* [Securities and Exchange Commission](https://www.sec.gov/litigation/investreport/34-81207.pdf) Report of Investigation Pursuant to Section 21(a) of the Securities Exchange Act of
+ 1934:  
+The DAO
+
 
 ## Vídeos
 
